@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f7fb" />
+    <title>Student Management Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="dashboard">
+      <header class="page-header">
+        <div>
+          <p class="eyebrow">YOUR CLASS</p>
+          <h1>Know your students at a glance</h1>
+          <p class="subtitle">A quick look at who's learning what.</p>
+        </div>
+        <div class="total-card">
+          <span class="total-label">Students in your roster</span>
+          <strong id="student-count">Loading...</strong>
+        </div>
+      </header>
+
+      <section class="roster-card">
+        <div class="roster-heading">
+          <div>
+            <h2>Your roster</h2>
+            <p>Find students by their current status.</p>
+          </div>
+          <div class="filters">
+            <button class="filter-button" id="load-all" type="button">
+              All students
+            </button>
+            <button class="filter-button" id="load-active" type="button">Active</button>
+            <button class="filter-button" id="load-inactive" type="button">Inactive</button>
+          </div>
+        </div>
+
+        <p id="message" class="message" role="status">
+          Choose a group to see your students here.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">ID</th>
+                <th scope="col">Name</th>
+                <th scope="col">Course</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody id="student-rows">
+              <tr class="empty-row">
+                <td colspan="4">No students here yet.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
